@@ -7,8 +7,8 @@ use Illuminate\Support\Facades\Auth;
 
 class Login extends Component
 {
-    public string $email = '';
-    public string $password = '';
+    public ?string $email = '';
+    public ?string $password = '';
 
     public function login()
     {
@@ -16,10 +16,17 @@ class Login extends Component
             'email' => $this->email,
             'password' => $this->password,
         ])) {
-            return redirect()->intended('/dashboard');
+
+            request()->session()->regenerate();
+
+            $this->reset();
+
+            return redirect()->intended('/app/dashboard');
         }
 
-        session()->flash('error', 'Invalid email or password.');
+        $this->addError('email', 'Credenciais inválidas');
+        $this->reset('password');
+        
     }
 
     public function render()

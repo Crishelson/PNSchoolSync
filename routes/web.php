@@ -3,5 +3,9 @@
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return view('livewire.auth.login');
+    return view('auth.login-page');
 });
+
+Route::get('/app/dashboard', function () {
+    return view('app.dashboard');
+})->middleware('auth');
