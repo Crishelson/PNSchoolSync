@@ -43,8 +43,8 @@ export default {
             {
                 pnschooldark: {
 
-                    primary: "#22c55e",
-                    secondary: "#16a34a",
+                    primary: "#16a34a",
+                    secondary: "#22c55e",
                     accent: "#14b8a6",
 
                     neutral: "#111827",

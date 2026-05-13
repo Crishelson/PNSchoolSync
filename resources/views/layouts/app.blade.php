@@ -21,7 +21,7 @@
                     <span class="text-md md:text-lg lg:text-xl font-bold">
                         PNSchoolSync
                     </span>
-                    <span class="text-xs sm:text-sm md:text-md text-medium pr-6">
+                    <span class="text-xs text-primary-content sm:text-sm md:text-md text-medium pr-6">
                         Bem-vindo, <span class="font-semibold">{{ auth()->user()->name }}</span>!
                     </span>
                 </div>

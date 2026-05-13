@@ -4,7 +4,7 @@
         @click="open = true"
         class="btn btn-primary btn-ghost btn-circle"
     >
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" stroke="currentColor">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-primary-content" fill="currentColor" viewBox="0 0 24 24" stroke="currentColor">
             <path d="M4 6h16M4 12h16M4 18h16" />
         </svg>
     </div>
@@ -28,13 +28,13 @@
     >
 
         <div class="flex items-center justify-between mb-8">
-            <h2 class="text-xl font-bold">
+            <h2 class="text-xl text-primary-content font-bold">
                 PNSchoolSync
             </h2>
 
             <button
                 @click="open = false"
-                class="btn btn-sm btn-circle btn-ghost"
+                class="btn btn-sm btn-circle text-primary-content btn-ghost"
             >
                 ✕
             </button>
@@ -47,7 +47,7 @@
 
                     <a
                         href="{{ route($module['route']) }}"
-                        class="flex items-center gap-3 py-2 rounded-lg hover:bg-primary/10 transition-colors"
+                        class="flex items-center gap-3 py-2 text-primary-content rounded-lg hover:bg-primary/10 transition-colors"
                     >
 
                         <x-dynamic-component :component="'icons.' . $module['icon']"/>
@@ -60,7 +60,9 @@
             @endforeach
 
         </nav>
-
+        <div class="flex justify-end relative ">
+            <livewire:components.logout/>
+        </div>
     </aside>
 
 </div>

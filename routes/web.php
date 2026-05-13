@@ -13,6 +13,7 @@ Route::middleware(['auth'])->prefix('app')->group(function () {
         ->name('dashboard');
 
     Route::view('/comunicados', 'modules.communicados.index')
+        ->middleware('role:student')
         ->name('modules.communicados');
 
 });
