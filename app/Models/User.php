@@ -30,6 +30,11 @@ class User extends Authenticatable
             'active' => 'boolean',
             'must_change_password' => 'boolean',
         ];
+
+        }
+    public function hasRole(array|string $roles): bool
+    {
+        return in_array($this->role, (array) $roles);
     }
 
     public function isAdmin(): bool

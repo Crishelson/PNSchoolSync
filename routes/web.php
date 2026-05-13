@@ -1,11 +1,18 @@
 <?php
 
+use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     return view('auth.login-page');
 });
 
-Route::get('/app/dashboard', function () {
-    return view('app.dashboard');
-})->middleware('auth');
+Route::middleware(['auth'])->prefix('app')->group(function () {
+
+    Route::view('/dashboard', 'app.dashboard')
+        ->name('dashboard');
+
+    Route::view('/comunicados', 'modules.communicados.index')
+        ->name('modules.communicados');
+
+});

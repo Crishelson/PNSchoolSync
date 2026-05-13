@@ -15,10 +15,14 @@
     <div class="drawer lg:drawer-open">
         <input id="sidebar" type="checkbox" class="drawer-toggle" />
         <div class="drawer-content flex flex-col">
-            <div class="navbar bg-base-100 border-b border-base-300">
-                <div class="flex-1">
-                    <span class="text-xl font-bold">
+            <div class="navbar bg-primary text-primary-content border-b border-base-300">
+                <x-sidebar />
+                <div class="flex-1 flex justify-between gap-4">
+                    <span class="text-md md:text-lg lg:text-xl font-bold">
                         PNSchoolSync
+                    </span>
+                    <span class="text-xs sm:text-sm md:text-md text-medium pr-6">
+                        Bem-vindo, <span class="font-semibold">{{ auth()->user()->name }}</span>!
                     </span>
                 </div>
             </div>

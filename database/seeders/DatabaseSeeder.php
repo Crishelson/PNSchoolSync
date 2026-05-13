@@ -25,5 +25,23 @@ class DatabaseSeeder extends Seeder
             'active' => true,
             'must_change_password' => false
         ]);
+
+        User::factory()->create([
+            'name' => 'Student User',
+            'email' => 'Student@example.com',
+            'password' => bcrypt('password'),
+            'role' => 'student',
+            'active' => true,
+            'must_change_password' => false
+        ]);
+
+        User::factory()->create([
+            'name' => 'Teacher User',
+            'email' => 'teacher@example.com',
+            'password' => bcrypt('password'),
+            'role' => 'teacher',
+            'active' => true,
+            'must_change_password' => false
+        ]);
     }
 }
