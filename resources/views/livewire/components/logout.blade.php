@@ -1,4 +1,4 @@
-<nav class="flex flex-col gap-2">
+<button class="flex flex-col gap-2">
     <a
         wire:click="logout"
         class="flex items-center text-primary-content rounded-lg hover:bg-primary/10 transition-colors"
@@ -12,4 +12,4 @@
         Sair
         </span>
     </a>
-</nav>
+</button>

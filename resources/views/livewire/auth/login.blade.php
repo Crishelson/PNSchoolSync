@@ -1,4 +1,4 @@
-<div class="w-full max-w-md">
+<div class="w-full max-w-[450px]">
     <h2 class="text-2xl font-medium mb-2 text-start">
         Login
     </h2>

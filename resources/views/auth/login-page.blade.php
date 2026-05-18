@@ -14,7 +14,12 @@
             </p>
         </div>
     </div>
-    <div class="w-full lg:w-1/3 flex items-center justify-center bg-base-300 p-8">
+    <div class="w-full lg:w-1/3 flex flex-col items-center justify-center bg-base-300 p-8">
         @livewire('auth.login')
+        <div class="flex justify-center inset-x-0 bottom-0 w-full">
+            <div class="flex text-xs opacity-60 gap-2 mt-1">
+                <span>&copy; 2026 PNSchoolSync. Todos os direitos reservados.</span> — <span>{{ config('app.version') }}</span>
+            </div>
+        </div>
     </div>
 @endsection

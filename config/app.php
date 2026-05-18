@@ -2,6 +2,10 @@
 
 return [
 
+    /* Respectivo a versão do software/web */
+
+    'version' => '1.0.0-beta',
+
     /*
     |--------------------------------------------------------------------------
     | Application Name
